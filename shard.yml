@@ -1,0 +1,10 @@
+name: ara3459
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Houseplants Care Coach — plans a gentle care routine for houseplants: sessions, minutes per plant and review time (ARA 3459, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3459:
+    main: src/main.cr
